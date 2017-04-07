@@ -15,8 +15,13 @@ Or clone
 the library has been carefully developed and unit tested but you are advised to run a unit test before using it in big application and or dependency
 
 `include dirname(__DIR__) . "/vendor/autoload.php";`
+
 `use Email\Validator;`
+
 `$email_validator = new Validator();`
+
 `$single_email = "msiddiqui.jmi@gmail.com";`
+
 `$result = $email_validator->validate($single_email); //returns array`
+
 `print($result['valid']);`
